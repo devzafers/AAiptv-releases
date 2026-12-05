@@ -1,24 +1,24 @@
 {
   "mobile": {
-    "versionCode": 10,
-    "versionName": "1.3.4",
+    "versionCode": 11,
+    "versionName": "1.3.5",
     "apk": {
-      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.4/AA-IPTV-MOBIL-1.3.4-arm64-v8a.apk",
-      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.4/AA-IPTV-MOBIL-1.3.4-armeabi-v7a.apk",
-      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.4/AA-IPTV-MOBIL-1.3.4-universal.apk"
+      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.5/AA-IPTV-MOBIL-1.3.5-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.5/AA-IPTV-MOBIL-1.3.5-armeabi-v7a.apk",
+      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.5/AA-IPTV-MOBIL-1.3.5-universal.apk"
     },
-    "notes": "Oynatıcıya sürüklenebilir sarma çubuğu eklendi (TV'de kumandayla ileri/geri). TV'de açılıştaki imleç gecikmesi giderildi.",
-    "minVersionCode": 10
+    "notes": "Güncelleme artık daha az yer istiyor ve giriş bilgileri her zaman korunuyor. Android 12+ telefonlarda güncellemeler onay sormadan kurulur.",
+    "minVersionCode": 11
   },
   "tv": {
-    "versionCode": 1000010,
-    "versionName": "1.3.4",
+    "versionCode": 1000011,
+    "versionName": "1.3.5",
     "apk": {
-      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.4/AA-IPTV-TV-1.3.4-arm64-v8a.apk",
-      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.4/AA-IPTV-TV-1.3.4-armeabi-v7a.apk",
-      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.4/AA-IPTV-TV-1.3.4-universal.apk"
+      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.5/AA-IPTV-TV-1.3.5-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.5/AA-IPTV-TV-1.3.5-armeabi-v7a.apk",
+      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.5/AA-IPTV-TV-1.3.5-universal.apk"
     },
-    "notes": "Oynatıcıya sürüklenebilir sarma çubuğu eklendi (TV'de kumandayla ileri/geri). TV'de açılıştaki imleç gecikmesi giderildi.",
-    "minVersionCode": 1000010
+    "notes": "Güncelleme artık daha az yer istiyor ve giriş bilgileri her zaman korunuyor. Android 12+ telefonlarda güncellemeler onay sormadan kurulur.",
+    "minVersionCode": 1000011
   }
 }

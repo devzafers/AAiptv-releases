@@ -1,0 +1,24 @@
+{
+  "mobile": {
+    "versionCode": 9,
+    "versionName": "1.3.3",
+    "apk": {
+      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.3/AA-IPTV-MOBIL-1.3.3-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.3/AA-IPTV-MOBIL-1.3.3-armeabi-v7a.apk",
+      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.3/AA-IPTV-MOBIL-1.3.3-universal.apk"
+    },
+    "notes": "Otomatik güncelleme eklendi",
+    "minVersionCode": 9
+  },
+  "tv": {
+    "versionCode": 1000009,
+    "versionName": "1.3.3",
+    "apk": {
+      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.3/AA-IPTV-TV-1.3.3-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.3/AA-IPTV-TV-1.3.3-armeabi-v7a.apk",
+      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.3/AA-IPTV-TV-1.3.3-universal.apk"
+    },
+    "notes": "Otomatik güncelleme eklendi",
+    "minVersionCode": 1000009
+  }
+}

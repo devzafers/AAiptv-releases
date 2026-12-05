@@ -1,0 +1,11 @@
+{
+  "version": "0.2.2",
+  "notes": "Otomatik güncelleme eklendi",
+  "pub_date": "2026-12-05T01:31:21Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSV0E3eHZIY1BIL1NLSGJld2ppVDBYTXAyZHNkK2I4bjFqVkx3MGJpMHhkclBLK0laRDNRQ1lRYmJSVldaem9sb1dDQ0lmMjA1ZzA5U0JoTms1b1lDMlNlWE1jZU5IZ3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM0MTM5CWZpbGU6QUEgSVBUViBQbGF5ZXJfMC4yLjJfeDY0LXNldHVwLmV4ZQpaZk1zL052R2dKL0IvenhrNHNqaE0rbTJ3ajNRa3FRbHBsTUhqTVA4SWxDbTZrU21XSVpaRzJZbWJuQ0kreUZ4YVJhU2JDWlpIcVF0Zm5PeTVEWXhBdz09Cg==",
+      "url": "https://github.com/devzafers/aaiptv-releases/releases/download/desktop-v0.2.2/AA-IPTV-Player-0.2.2-x64-setup.exe"
+    }
+  }
+}

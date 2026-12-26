@@ -1,24 +1,24 @@
 {
   "mobile": {
-    "versionCode": 12,
-    "versionName": "1.3.6",
+    "versionCode": 13,
+    "versionName": "1.3.7",
     "apk": {
-      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.6/AA-IPTV-MOBIL-1.3.6-arm64-v8a.apk",
-      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.6/AA-IPTV-MOBIL-1.3.6-armeabi-v7a.apk",
-      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.6/AA-IPTV-MOBIL-1.3.6-universal.apk"
+      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-MOBIL-1.3.7-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-MOBIL-1.3.7-armeabi-v7a.apk",
+      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-MOBIL-1.3.7-universal.apk"
     },
-    "notes": "Kayıtlı hesaplar arasında geçiş düzeldi, şifreyi yeniden girmek gerekmiyor. Dizilerde İzle düğmesi kaldığın bölümü ya da sıradakini açar. TV'de uzun film ve dizi açıklamaları Devamını oku ile okunabilir.",
-    "minVersionCode": 12
+    "notes": "İzleme geçmişi, Listem ve favoriler artık her hesap için ayrı saklanıyor. Hesap değiştirince hiçbiri silinmiyor.",
+    "minVersionCode": 13
   },
   "tv": {
-    "versionCode": 1000012,
-    "versionName": "1.3.6",
+    "versionCode": 1000013,
+    "versionName": "1.3.7",
     "apk": {
-      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.6/AA-IPTV-TV-1.3.6-arm64-v8a.apk",
-      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.6/AA-IPTV-TV-1.3.6-armeabi-v7a.apk",
-      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.6/AA-IPTV-TV-1.3.6-universal.apk"
+      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-TV-1.3.7-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-TV-1.3.7-armeabi-v7a.apk",
+      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-TV-1.3.7-universal.apk"
     },
-    "notes": "Kayıtlı hesaplar arasında geçiş düzeldi, şifreyi yeniden girmek gerekmiyor. Dizilerde İzle düğmesi kaldığın bölümü ya da sıradakini açar. TV'de uzun film ve dizi açıklamaları Devamını oku ile okunabilir.",
-    "minVersionCode": 1000012
+    "notes": "İzleme geçmişi, Listem ve favoriler artık her hesap için ayrı saklanıyor. Hesap değiştirince hiçbiri silinmiyor.",
+    "minVersionCode": 1000013
   }
 }

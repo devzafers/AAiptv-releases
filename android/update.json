@@ -1,24 +1,24 @@
 {
   "mobile": {
-    "versionCode": 13,
-    "versionName": "1.3.7",
+    "versionCode": 14,
+    "versionName": "1.3.8",
     "apk": {
-      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-MOBIL-1.3.7-arm64-v8a.apk",
-      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-MOBIL-1.3.7-armeabi-v7a.apk",
-      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-MOBIL-1.3.7-universal.apk"
+      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.8/AA-IPTV-MOBIL-1.3.8-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.8/AA-IPTV-MOBIL-1.3.8-armeabi-v7a.apk",
+      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.8/AA-IPTV-MOBIL-1.3.8-universal.apk"
     },
-    "notes": "İzleme geçmişi, Listem ve favoriler artık her hesap için ayrı saklanıyor. Hesap değiştirince hiçbiri silinmiyor.",
-    "minVersionCode": 13
+    "notes": "Yeni hesap eklerken bilgiler yanlış girilirse artık açık hesaptan çıkılmıyor.",
+    "minVersionCode": 14
   },
   "tv": {
-    "versionCode": 1000013,
-    "versionName": "1.3.7",
+    "versionCode": 1000014,
+    "versionName": "1.3.8",
     "apk": {
-      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-TV-1.3.7-arm64-v8a.apk",
-      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-TV-1.3.7-armeabi-v7a.apk",
-      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.7/AA-IPTV-TV-1.3.7-universal.apk"
+      "arm64-v8a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.8/AA-IPTV-TV-1.3.8-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.8/AA-IPTV-TV-1.3.8-armeabi-v7a.apk",
+      "universal": "https://github.com/devzafers/aaiptv-releases/releases/download/android-v1.3.8/AA-IPTV-TV-1.3.8-universal.apk"
     },
-    "notes": "İzleme geçmişi, Listem ve favoriler artık her hesap için ayrı saklanıyor. Hesap değiştirince hiçbiri silinmiyor.",
-    "minVersionCode": 1000013
+    "notes": "Yeni hesap eklerken bilgiler yanlış girilirse artık açık hesaptan çıkılmıyor.",
+    "minVersionCode": 1000014
   }
 }
